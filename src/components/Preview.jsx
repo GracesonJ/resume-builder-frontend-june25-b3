@@ -46,7 +46,7 @@ function Preview({ userInput, isResumeAdded, resumeId, setUserInput }) {
 
 
           {/* History */}
-          <p><Link href={"/history"}><button className='btn btn-primary align-items-center d-flex justify-content-center btn-lg'><FaHistory /></button></Link></p>
+          <p><Link href={"/history"}><button type='button' className='btn btn-primary align-items-center d-flex justify-content-center btn-lg'><FaHistory /></button></Link></p>
           <Link href={"/"}> <p className='btn text-primary'>BACK</p></Link>
         </Stack>
 
